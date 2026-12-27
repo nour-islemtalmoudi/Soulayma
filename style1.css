@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #555;
+    background-color: white;
+}
+
+section {
+    padding: 60px;
+}
+.menu {
+    background-color: white;
+    padding: 10px 5%;
+    box-shadow: 0 2px 5px #eeeeee;
+}
+
+.logo {
+    color: #8b70bd;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar-item {
+    color: #555;
+    font-weight: bold;
+}
+
+.navbar-item:hover {
+    color: #8b70bd;
+    background-color: #f5f1fa;
+}
+
+
+/* ACCUEIL */
+.accueil {
+    background-color: #f5f1fa;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.bonjour {
+    color: #8b70bd;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.nom {
+    color: #72559e;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.specialite {
+    color: #8b70bd;
+    font-size: 22px;
+}
+
+.texte {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.bouton {
+    background-color: #8b70bd;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 22px;
+    margin-right: 10px;
+}
+
+.bouton:hover {
+    background-color: #72559e;
+}
+
+.bouton2 {
+    background-color: white;
+    color: #8b70bd;
+    border: 1px solid #8b70bd;
+    border-radius: 20px;
+    padding: 12px 22px;
+}
+
+.bouton2:hover {
+    background-color: #eee7f7;
+}
+
+.photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+
+/* TITRES */
+.titre {
+    color: #8b70bd;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sous-titre {
+    color: #8b70bd;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 25px 0 20px;
+}
+
+
+/* A PROPOS */
+.partie {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.carte {
+    background-color: #f5f1fa;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.titre-carte {
+    color: #8b70bd;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.carte p {
+    color: #555;
+    margin: 10px 0;
+}
+
+
+/* FORMATION */
+.fond {
+    background-color: #f5f1fa;
+}
+
+.formation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bloc {
+    background-color: white;
+    border-left: 4px solid #8b70bd;
+    border-radius: 10px;
+    padding: 20px;
+    width: 45%;
+}
+
+.annee {
+    display: inline-block;
+    background-color: #eee7f7;
+    color: #8b70bd;
+    padding: 7px 15px;
+    border-radius: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.bloc h3 {
+    color: #8b70bd;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.bloc p {
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* COMPETENCES */
+#competences .columns {
+    margin-top: 20px;
+}
+
+#competences .carte {
+    background-color: #f5f1fa;
+    height: 100%;
+}
+
+#competences .carte:hover {
+    background-color: #eee7f7;
+}
+
+#competences .carte h3 {
+    color: #8b70bd;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* OUTILS */
+.outils {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.outils span {
+    background-color: #542c87;
+    color: black;
+    padding: 10px 18px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+
+/* PROJETS UNIVERSITAIRES */
+#projets {
+    background-color: #a090b4;
+}
+
+.carte-projet {
+    background-color: rgb(174, 150, 177);
+    border-left: 4px solid #8b70bd;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    text-align: left;
+}
+
+.carte-projet:hover {
+    background-color: #8361b5;
+}
+
+.numero {
+    background-color: #9283a6;
+    color: #8b70bd;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.carte-projet h3 {
+    color: #8b70bd;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.carte-projet p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.date-projet {
+    color: #8b70bd;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.technologies span {
+    background-color: #eee7f7;
+    color: #72559e;
+    padding: 8px 14px;
+    border-radius: 15px;
+    font-size: 13px;
+}
+#contact {
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+.contact {
+    background-color: #1f0d20;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 25px auto;
+}
+
+.contact p {
+    margin: 15px 0;
+    color: #555;
+}
+
+.contact a {
+    color: #8b70bd;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    color: #72559e;
+}
+
+
+/* PIED DE PAGE */
+.bas {
+    background-color: #eee7f7;
+    padding: 25px;
+    color: #72559e;
+}
+
+.bas p {
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+
+    .nom {
+        font-size: 32px;
+    }
+
+    .specialite {
+        font-size: 18px;
+    }
+
+    .photo {
+        width: 200px;
+        height: 200px;
+        margin-top: 20px;
+    }
+
+    .bloc {
+        width: 100%;
+    }
+
+    .bouton,
+    .bouton2 {
+        margin: 5px;
+    }
+
+    .titre {
+        font-size: 25px;
+    }
+}
